@@ -1,0 +1,10 @@
+node_modules/
+runtime/
+*.bak-*
+*.exe.new
+*.exe.new~
+*.exe.new.new
+tmp/
+*.log
+.DS_Store
+Thumbs.db

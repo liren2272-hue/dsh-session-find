@@ -1,0 +1,6 @@
+# Ctrl+F 跨会话全文搜索：宿主搜索服务 + 客户端搜索框浮层。
+- insert:
+    - id: dsh-session-find
+      name: '@local/dsh-session-find'
+      config:
+        enabled: true

@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-session-find",
+  "version": "0.1.0",
+  "icon": "./icon.svg",
+  "private": true,
+  "type": "module",
+  "description": "Ctrl+F global full-text search across every past conversation. Host half keeps the Go bitmap inverted index warm and serves ranked hits over a local web route.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "engine/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
